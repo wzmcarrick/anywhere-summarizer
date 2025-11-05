@@ -1,0 +1,16 @@
+:host, :root { all: initial; }
+
+.as-header { display:flex; align-items:center; justify-content:space-between; padding:10px 12px; background:#111; color:#fff; cursor:move; }
+.as-title { font-weight:700; font-size:14px; letter-spacing:.2px; }
+.as-actions button { background:#333; color:#fff; border:none; padding:6px 10px; border-radius:8px; margin-left:6px; font-size:12px; cursor:pointer; }
+.as-actions button:hover { background:#444; }
+
+.as-body { background:#fff; max-height:60vh; overflow:auto; padding:12px; line-height:1.5; font-size:14px; color:#222; }
+.as-body .as-loading { color:#555; font-style:italic; }
+.as-body .as-error { color:#b00020; white-space:pre-wrap; }
+.as-body .as-markdown h1, .as-body .as-markdown h2, .as-body .as-markdown h3 { margin:8px 0; }
+.as-body .as-markdown ul { margin:8px 0 8px 18px; }
+.as-body code { background:#f3f3f3; padding:2px 4px; border-radius:4px; }
+
+.as-footer { background:#f7f7f8; color:#666; font-size:12px; padding:8px 12px; border-top:1px solid #eee; }
+.as-empty { color:#888; }

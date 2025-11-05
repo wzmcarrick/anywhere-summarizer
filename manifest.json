@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Anywhere Summarizer",
+  "description": "Summarize / Translate / Rewrite selected text anywhere, with a draggable in-page result panel.",
+  "version": "0.1.0",
+  "icons": {
+    "128": "assets/icon-128.png"
+  },
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Anywhere Summarizer",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "summarize_selection": {
+      "suggested_key": {
+        "default": "Alt+S"
+      },
+      "description": "Summarize selected text"
+    }
+  }
+}

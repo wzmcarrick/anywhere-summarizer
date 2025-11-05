@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Anywhere Summarizer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main>
+    <h1>Anywhere Summarizer</h1>
+    <section class="row">
+      <label>Mode</label>
+      <select id="mode">
+        <option value="summarize">Summarize</option>
+        <option value="translate">Translate</option>
+        <option value="simplify">Simplify</option>
+        <option value="expand">Expand</option>
+        <option value="professional">Professional</option>
+      </select>
+    </section>
+    <section class="row">
+      <label>Target language</label>
+      <select id="lang">
+        <option value="auto">Auto</option>
+        <option value="zh">中文</option>
+        <option value="en">English</option>
+      </select>
+    </section>
+    <section class="row">
+      <label>Model</label>
+      <input id="model" placeholder="gpt-4o-mini" />
+    </section>
+
+    <button id="apply">Save as default</button>
+
+    <h2>Last result</h2>
+    <pre id="last"></pre>
+
+    <p class="hint">
+      Set API Key & defaults in <a href="#" id="openOptions">Options</a>.
+    </p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
